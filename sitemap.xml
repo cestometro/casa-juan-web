@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.casajuan.es/</loc>
+    <lastmod>2026-05-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.casajuan.es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casajuan.es/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.casajuan.es/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casajuan.es/"/>
+  </url>
+  <url>
+    <loc>https://www.casajuan.es/carta</loc>
+    <lastmod>2026-05-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.casajuan.es/carta"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casajuan.es/carta?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.casajuan.es/carta?lang=it"/>
+  </url>
+  <url>
+    <loc>https://www.casajuan.es/reservar</loc>
+    <lastmod>2026-05-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.casajuan.es/reservar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casajuan.es/reservar?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.casajuan.es/reservar?lang=it"/>
+  </url>
+  <url>
+    <loc>https://www.casajuan.es/donde-estamos</loc>
+    <lastmod>2026-05-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.casajuan.es/donde-estamos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casajuan.es/donde-estamos?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.casajuan.es/donde-estamos?lang=it"/>
+  </url>
+  <url>
+    <loc>https://www.casajuan.es/assets/carta-casa-juan.pdf</loc>
+    <lastmod>2026-05-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>
